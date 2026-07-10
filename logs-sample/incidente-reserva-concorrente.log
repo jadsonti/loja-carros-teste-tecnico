@@ -1,0 +1,9 @@
+2026-07-10 14:12:01.100 [http-nio-8080-exec-3] INFO  correlationId=a1b2c3d4 com.jadson.lojacarros.service.VeiculoService - Solicitação de reserva id=42 statusAtual=DISPONIVEL
+2026-07-10 14:12:01.105 [http-nio-8080-exec-7] INFO  correlationId=e5f6g7h8 com.jadson.lojacarros.service.VeiculoService - Solicitação de reserva id=42 statusAtual=DISPONIVEL
+2026-07-10 14:12:01.140 [http-nio-8080-exec-3] INFO  correlationId=a1b2c3d4 com.jadson.lojacarros.service.VeiculoService - Veículo reservado com sucesso id=42 placa=ABC1D23
+2026-07-10 14:12:01.145 [http-nio-8080-exec-7] INFO  correlationId=e5f6g7h8 com.jadson.lojacarros.service.VeiculoService - Veículo reservado com sucesso id=42 placa=ABC1D23
+2026-07-10 14:12:08.220 [http-nio-8080-exec-2] WARN  correlationId=9aa8bb77 com.jadson.lojacarros.service.VeiculoService - Reserva rejeitada id=42 statusAtual=RESERVADO
+2026-07-10 14:15:33.010 [http-nio-8080-exec-5] INFO  correlationId=1122aabb com.jadson.lojacarros.service.VeiculoService - Solicitação de reserva id=42 statusAtual=DISPONIVEL
+2026-07-10 14:15:33.018 [http-nio-8080-exec-9] INFO  correlationId=3344ccdd com.jadson.lojacarros.service.VeiculoService - Solicitação de reserva id=42 statusAtual=DISPONIVEL
+2026-07-10 14:15:33.040 [http-nio-8080-exec-5] INFO  correlationId=1122aabb com.jadson.lojacarros.service.VeiculoService - Veículo reservado com sucesso id=42 placa=ABC1D23
+2026-07-10 14:15:33.055 [http-nio-8080-exec-9] ERROR correlationId=3344ccdd com.jadson.lojacarros.service.VeiculoService - Conflito de concorrência na reserva id=42 — outro processo alterou o registro
